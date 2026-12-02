@@ -1,0 +1,89 @@
+@font-face { font-family: "Atkinson Next"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Next"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/atkinson-hyperlegible-next-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Next"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/atkinson-hyperlegible-next-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Mono"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/atkinson-hyperlegible-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Mono"; font-weight: 600; font-style: normal; font-display: swap; src: url("/fonts/atkinson-hyperlegible-mono-latin-600-normal.woff2") format("woff2"); }
+
+:root {
+  --font: "Atkinson Next", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  --mono: "Atkinson Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+  --t-xs: 0.75rem;
+  --t-sm: 0.8125rem;
+  --t-base: 0.9375rem;
+  --t-md: 1.0625rem;
+  --t-lg: 1.375rem;
+  --t-xl: 1.75rem;
+
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px;
+  --radius: 5px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --rail-w: 88px;
+  --list-w: 392px;
+}
+
+/* Daylight: cool paper, ink, and one warm signal colour that means "waiting on you". */
+:root, :root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #e6ebf0;
+  --pane: #f2f5f8;
+  --case: #fbfcfd;
+  --sunk: #e9eef3;
+  --ink: #16202b;
+  --ink-2: #425267;
+  --ink-3: #566579;
+  --line: #d3dbe4;
+  --line-strong: #aab6c4;
+  --accent: #f2be2e;
+  --on-accent: #16202b;
+  --threat: #b0202e;
+  --benign: #17693f;
+  --review: #7a520a;
+  --sev-critical: #c0243a;
+  --sev-high: #bf5214;
+  --sev-medium: #425267;
+  --sev-low: #566579;
+  --chart: #3b6a9c;
+  --chart-dim: #b9cbe0;
+  --focus: #16202b;
+  --shadow: 0 1px 2px rgb(22 32 43 / 0.08), 0 8px 24px rgb(22 32 43 / 0.10);
+}
+
+/* Dusk: slate blues, not black. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #141b24;
+  --pane: #1a232e;
+  --case: #202b38;
+  --sunk: #18212b;
+  --ink: #e7ecf2;
+  --ink-2: #b1bdcc;
+  --ink-3: #8896a9;
+  --line: #2d3a4a;
+  --line-strong: #46566b;
+  --accent: #f4c93e;
+  --on-accent: #16202b;
+  --threat: #ff97a1;
+  --benign: #62cd96;
+  --review: #ebbb4c;
+  --sev-critical: #ff7384;
+  --sev-high: #f59d52;
+  --sev-medium: #b1bdcc;
+  --sev-low: #8896a9;
+  --chart: #86b2e3;
+  --chart-dim: #3a5069;
+  --focus: #e7ecf2;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.35), 0 10px 28px rgb(0 0 0 / 0.40);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --bg: #141b24; --pane: #1a232e; --case: #202b38; --sunk: #18212b;
+    --ink: #e7ecf2; --ink-2: #b1bdcc; --ink-3: #8896a9; --line: #2d3a4a; --line-strong: #46566b;
+    --accent: #f4c93e; --threat: #ff97a1; --benign: #62cd96; --review: #ebbb4c;
+    --sev-critical: #ff7384; --sev-high: #f59d52; --sev-medium: #b1bdcc; --sev-low: #8896a9;
+    --chart: #86b2e3; --chart-dim: #3a5069; --focus: #e7ecf2;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.35), 0 10px 28px rgb(0 0 0 / 0.40);
+  }
+}
